@@ -515,8 +515,8 @@ decal(logoMat(),4.2,2.1,X(480),4.1,Y(533),180);
  scene.add(g)}
 /* 西牆邊：壺鈴、藥球、跳箱、收納、划船機、風扇車 */
 place(kbRack(),1.6,31.55);place(medRack(),3.4,31.55);place(plyoStack(),4.9,31.5);for(const x of[6.3,7.6,15.2])place(airBike(),x,31.45,90);for(const x of[10.7,13.2])place(rower(),x,31.45,90);
-/* 八站整組、樓梯機、橢圓機（位置為示意） */
-put('八站整組',eightStation(),X(752),Y(316),0,.85);
+/* 樓梯機、橢圓機（位置為示意） */
+/* 八站整組（八角籠與草皮區中間）依使用者 2027-01-02 要求拿掉 */
 [[stairClimber,1000],[stairClimber,1026],[elliptical,1052],[elliptical,1078]].forEach(([f,p],i)=>put(i<2?'樓梯機':'橢圓機',f(),41.45,5.0+i*1.1,-90,.95));
 /* ---------- 心肺：12 台跑步機，面 518 巷落地窗 ---------- */
 const TRD=i=>X(1190)+i*1.075;for(let i=0;i<12;i++)place(treadmill(),TRD(i),Y(966),180);
