@@ -369,7 +369,7 @@ nw(361,537,365,700,H);nw(363,537,976,540,H);wl(974,535,978,1005,H);             
 /* 柱 */
 const COL=[[398,163],[635,163],[987,160],[398,523],[635,523],[987,523],[987,886],[987,1000],[1320,341],[1320,523],[1320,1000]],CO2=[[1320,109],[1668,109],[1668,341],[1668,523],[1668,692],[1668,886],[1668,1000]];
 COL.forEach(([a,b])=>{const x=X(a),y=Y(b);pbox(.95,H,.95,M.wall,x,0,y);pbox(.99,.9,.99,M.red,x,3.1,y);pbox(.99,.35,.99,M.red,x,0,y)});CO2.forEach(([a,b])=>pbox(.95,H,.95,ND,X(a),0,Y(b)));
-{const x=X(1320),z=-Y(886);cyl(scene,.62,.62,H,M.wall,x,H/2,z,32);cyl(scene,.64,.64,.9,M.red,x,3.55,z,32);cyl(scene,.64,.64,.35,M.red,x,.175,z,32)}   // 重訓區圓柱
+/* 重訓區圓柱：使用者要求拿掉（2027-01-01） */
 const HS={brz:std(0x8a6a43,.32,.75),dark:std(0x1d1c1b,.3,.2),glow:new THREE.MeshBasicMaterial({color:0xffe2ae}),wood:std(0x5a3c28,.5)};
 const marble=(bg,vein,n,seed)=>canvasTex(1024,1024,(g,w,h)=>{g.fillStyle=bg;g.fillRect(0,0,w,h);for(let i=0;i<n;i++){g.strokeStyle=`rgba(${vein},${.05+rnd()*.16})`;g.lineWidth=1+rnd()*5;g.beginPath();let x=rnd()*w,y=-20;g.moveTo(x,y);while(y<h+20){x+=(rnd()-.42)*110;y+=30+rnd()*70;g.lineTo(x,y)}g.stroke()}});
 const MW=marble('#efece6','120,108,94',34),MD=marble('#2b2a2c','214,186,140',26);
